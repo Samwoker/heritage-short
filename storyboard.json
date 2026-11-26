@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "film": {
+    "title": "Grandfather's Chira",
+    "title_local": "የአያቴ ጭራ",
+    "logline": "On his first ride in the Agew horse celebration at Injibara, a boy carries the chira his late grandfather, Ato Teshale Belete, gave him, and hears his grandfather's voice.",
+    "language": "am",
+    "audience": "Young Ethiopians, especially Agew and Amhara youth at home and abroad, watching on a phone with sound on.",
+    "intent": "Leave the viewer feeling pride and a connection to their ancestors, and hope that the tradition continues through them.",
+    "target_duration_s": 80
+  },
+  "style": {
+    "style_block": "warm hand-painted gouache illustration, soft paper grain, golden Ethiopian highland morning light, rich palette of highland green, ochre, white, red and warm yellow, gentle simplified shapes, calm dignified composition",
+    "negative": "no text, no letters, no watermark, no extra fingers, no modern objects, no photorealism"
+  },
+  "characters": [
+    {
+      "id": "grandson",
+      "description": "an Ethiopian Agew boy about 13 years old, Habesha East African features, dark brown skin, slim, short tightly curled black hair, a bright and serious face, wearing a traditional white handwoven cotton gabi wrapped over his shoulders and tied across his chest for riding, cream jodhpur-style trousers narrow at the calf, and simple leather sandals",
+      "sheet_prompt": "a single full-length portrait of one boy standing alone, three-quarter view, face clearly visible, plain cream background, even soft light, only one figure",
+      "seed": 11
+    }
+  ],
+  "narration": {
+    "model": "gemini-3.8-flash-lite-tts",
+    "fallback_model": "gemini-3.8-flash-lite-tts",
+    "lead_in_s": 0.4,
+    "tail_s": 0.6,
+    "voice": "Algenib",
+    "style_instruction": "an old Agew grandfather speaking softly to his grandson, warm, proud and unhurried, a little gravelly, with gentle pauses"
+  },
+  "keyframes": {
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "size": 1024,
+    "max_attempts": 3
+  },
+  "video": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "width": 704,
+    "height": 704,
+    "num_frames": 49,
+    "steps": 20,
+    "guidance": 5.0,
+    "precision": "fp16",
+    "batch_size": 3,
+    "time_budget_min": 60
+  },
+  "music": {
+    "model": "acestep-v15-turbo",
+    "caption": "Agew and Gojjam folk-inspired instrumental underscore, a low bowed masinko and a soft kebero drum pulse over a warm drone, proud but warm, sparse and steady under a spoken voice, no strong lead melody, mid-tempo",
+    "bpm": 90,
+    "keyscale": "D Minor",
+    "duration_s": 95,
+    "instrumental": true,
+    "seeds": [
+      7,
+      21,
+      42
+    ],
+    "chosen": null,
+    "cues": [
+      {
+        "shot": "s01",
+        "note": "Enter quietly on the drone with a light kebero pulse."
+      },
+      {
+        "shot": "s07",
+        "note": "Rise a little with the procession: fuller drum and masinko."
+      },
+      {
+        "shot": "s09",
+        "note": "Settle back to the drone and fade under the end card."
+      }
+    ]
+  },
+  "mix": {
+    "voice_lufs": -16,
+    "music_lufs": -20,
+    "target_lufs": -14,
+    "true_peak_db": -1.0,
+    "duck": {
+      "threshold": 0.02,
+      "ratio": 6,
+      "attack_ms": 300,
+      "release_ms": 1500
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "reason": "Opens on the sound and sight of the horses before any person, so the place and the tradition come first.",
+      "beat": "Dawn in Injibara: the horses are waking the town.",
+      "shot_size": "extreme_wide",
+      "duration_s": 9,
+      "narration": {
+        "text": "ስማ ልጄ… ይህ የፈረሶች ድምፅ ነው። ጎህ ሲቀድ፣ እንጅባራ በፈረሶች ኮቴ ትነቃለች።",
+        "subtitle_en": "Listen, my child… that is the sound of the horses. At dawn, Injibara wakes to their hooves."
+      },
+      "keyframe": {
+        "prompt": "silhouettes of several decorated horses on a misty green Ethiopian highland field at first light, their breath steaming in the cold air, a pale gold sky behind them, subject centred",
+        "characters": [],
+        "seed": 101
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 201,
+        "priority": 5,
+        "zoom_from": 1.0,
+        "zoom_to": 1.1,
+        "pan": "right"
+      }
+    },
+    {
+      "id": "s02",
+      "reason": "Introduces the grandson and the chira together on the morning that matters, while the grandfather's voice tells us he rode here too.",
+      "beat": "The first day: the boy, his horse and his grandfather's chira.",
+      "shot_size": "medium",
+      "duration_s": 9,
+      "narration": {
+        "text": "ዛሬ የመጀመሪያ ቀንህ ነው። እኔም እንዳንተ ልጅ ሆኜ፣ በዚህ ሜዳ ላይ ፈረስ ጋልቤአለሁ።",
+        "subtitle_en": "Today is your first day. I too, when I was a boy like you, rode a horse on this field."
+      },
+      "keyframe": {
+        "prompt": "the grandson standing beside his horse in soft early morning light, gently stroking its neck, a chira, a traditional Agew fly whisk of long pale cream horse hair bound to a short handle wrapped in dark leather tucked into the fold of his gabi; the horse is a young chestnut horse with a white blaze, red leather saddle over a woven saddle cloth in red, yellow, green and blue stripes, a beaded breast collar with rows of white shells, long red and yellow wool tassels on the bridle and forehead, small brass bells on the collar, subject centred",
+        "characters": [
+          "grandson"
+        ],
+        "seed": 102
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 202,
+        "priority": 4,
+        "zoom_from": 1.0,
+        "zoom_to": 1.08,
+        "pan": "none"
+      },
+      "framing": {
+        "focus_x": 0.45,
+        "focus_y": 0.4
+      }
+    },
+    {
+      "id": "s03",
+      "reason": "Moves back into memory and passes the tradition one generation up: he learned it from his father.",
+      "beat": "Memory: a boy watching his father dress a horse.",
+      "shot_size": "wide",
+      "duration_s": 9,
+      "narration": {
+        "text": "አባቴ ፈረሱን ሲያስጌጥ እያየሁ ነው ያደግሁት። \"ለአገው፣ ፈረስ ቤተሰብ ነው\" ይል ነበር።",
+        "subtitle_en": "I grew up watching my father dress his horse. \"For the Agew, a horse is family,\" he used to say."
+      },
+      "keyframe": {
+        "prompt": "a memory from long ago, warm faded sepia-tinted colours, soft edges: a small Ethiopian boy with dark brown skin in a white gabi watching his father, a strong Ethiopian horseman with dark brown skin, short curly hair and a white gabi, tie red wool tassels to a horse's bridle beside a round thatched tukul house in the green highlands, subject centred",
+        "characters": [],
+        "seed": 103
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 203,
+        "priority": 6,
+        "zoom_from": 1.05,
+        "zoom_to": 1.0,
+        "pan": "left"
+      }
+    },
+    {
+      "id": "s04",
+      "reason": "Gives the history its place, kept general and solemn: the horsemen of the resistance.",
+      "beat": "Memory: the fathers who stood for freedom.",
+      "shot_size": "extreme_wide",
+      "duration_s": 8,
+      "narration": {
+        "text": "ጣሊያን አገራችንን በወረረ ጊዜ፣ አባቶቻችን በፈረሶቻቸው ላይ ሆነው ለነጻነት ቆሙ።",
+        "subtitle_en": "When the Italians invaded our country, our fathers stood for freedom on their horses."
+      },
+      "keyframe": {
+        "prompt": "a memory from long ago, warm faded sepia-tinted colours, soft edges: a line of Ethiopian horsemen in white gabis on horseback seen from behind, standing still on a misty highland ridge, facing the horizon, solemn and brave, no weapons visible, subject centred",
+        "characters": [],
+        "seed": 104
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 204,
+        "priority": 7,
+        "zoom_from": 1.0,
+        "zoom_to": 1.08,
+        "pan": "up"
+      }
+    },
+    {
+      "id": "s05",
+      "reason": "The object at the heart of the film: the moment the chira was given, shown only through hands so the grandfather keeps his own face.",
+      "beat": "Memory: the chira passes from his hands to the boy's.",
+      "shot_size": "insert",
+      "duration_s": 8,
+      "narration": {
+        "text": "ይህን ጭራ ሰጥቼሃለሁ። የአገው ሕዝብ ቅርስ ነው። አጥብቀህ ያዘው።",
+        "subtitle_en": "I gave you this chira. It is the heritage of the Agew people. Hold it tight."
+      },
+      "keyframe": {
+        "prompt": "a memory from long ago, warm faded sepia-tinted colours, soft edges: close-up of an old man's weathered brown hands, the edge of a white cotton gabi at his wrist, placing a chira, a traditional Agew fly whisk of long pale cream horse hair bound to a short handle wrapped in dark leather into a young boy's open hands, the long horse hair falling over their fingers, warm light, only hands visible, no faces, subject centred",
+        "characters": [],
+        "seed": 105
+      },
+      "motion": {
+        "mode": "wan",
+        "prompt": "the old hands slowly close the boy's fingers around the handle, the long horse hair sways gently, the camera is still",
+        "seed": 205,
+        "priority": 2,
+        "zoom_from": 1.0,
+        "zoom_to": 1.1,
+        "pan": "none"
+      }
+    },
+    {
+      "id": "s06",
+      "reason": "Turns the personal memory into a shared one: the association exists so that nobody forgets.",
+      "beat": "The association gathers.",
+      "shot_size": "wide",
+      "duration_s": 7,
+      "narration": {
+        "text": "ማኅበራችን በየዓመቱ የሚሰበሰበው፣ ያንን ታሪክ እንዳንረሳ ነው።",
+        "subtitle_en": "Our association gathers every year so that we never forget that story."
+      },
+      "keyframe": {
+        "prompt": "many riders in white gabis, Ethiopian men with dark brown skin and Habesha features, bareheaded or with a simple white cotton cloth on the head, no turbans, and decorated horses gathering on a green celebration field in morning sun, colourful striped saddle cloths and red and yellow tassels everywhere, green hills behind, subject centred",
+        "characters": [],
+        "seed": 106
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 206,
+        "priority": 8,
+        "zoom_from": 1.0,
+        "zoom_to": 1.1,
+        "pan": "left"
+      }
+    },
+    {
+      "id": "s07",
+      "reason": "The emotional peak begins: the full procession in colour and movement.",
+      "beat": "The procession fills the field.",
+      "shot_size": "extreme_wide",
+      "duration_s": 7,
+      "narration": {
+        "text": "እነሆ! ፈረሶቹ በቃጭልና በዘርፍ አጊጠው፣ ሜዳውን ሞሉት።",
+        "subtitle_en": "Look! The horses, dressed in bells and tassels, fill the field."
+      },
+      "keyframe": {
+        "prompt": "a grand procession of many decorated horses with riders in white gabis (Ethiopian men with dark brown skin and Habesha features, bareheaded or with a simple white cotton cloth on the head, no turbans) moving across a wide green field in bright sun, tassels flying, colourful saddle cloths, an Ethiopian crowd of men, women and children with dark brown skin, wearing white netela shawls and gabis, lining the edge of the field, green highlands behind, subject centred",
+        "characters": [],
+        "seed": 107
+      },
+      "motion": {
+        "mode": "wan",
+        "prompt": "the horses move steadily across the field from left to right, tassels and gabis flutter, the camera slowly pans with them",
+        "seed": 207,
+        "priority": 3,
+        "zoom_from": 1.0,
+        "zoom_to": 1.08,
+        "pan": "right"
+      }
+    },
+    {
+      "id": "s08",
+      "reason": "The peak lands on the grandson: he rides among them, and his grandfather's absence is answered by the chira in his hand.",
+      "beat": "He is among them, with the chira raised.",
+      "shot_size": "medium",
+      "duration_s": 8,
+      "narration": {
+        "text": "አንተም ከነሱ መካከል ነህ። እኔ ባልኖርም፣ ጭራዬ ካንተ ጋር ነው።",
+        "subtitle_en": "And you are among them. Even though I am gone, my chira is with you."
+      },
+      "keyframe": {
+        "prompt": "the grandson riding his horse in the procession, back straight, proud, holding a single chira raised high in his right hand and the reins in his left hand; the chira is a traditional Agew fly whisk of long pale cream horse hair bound to a short handle wrapped in dark leather; the horse is a young chestnut horse with a white blaze, red leather saddle over a woven saddle cloth in red, yellow, green and blue stripes, a beaded breast collar with rows of white shells, long red and yellow wool tassels on the bridle and forehead, small brass bells on the collar; behind him, softly blurred, an Ethiopian crowd of men, women and children with dark brown skin, wearing white netela shawls and gabis, cheering, bright sun, subject centred",
+        "characters": [
+          "grandson"
+        ],
+        "seed": 108
+      },
+      "motion": {
+        "mode": "wan",
+        "prompt": "the horse walks forward proudly, the boy keeps the chira raised and it sways in the wind, the crowd moves behind, the camera tracks gently alongside",
+        "seed": 208,
+        "priority": 1,
+        "zoom_from": 1.0,
+        "zoom_to": 1.08,
+        "pan": "none"
+      },
+      "framing": {
+        "focus_x": 0.5,
+        "focus_y": 0.35
+      }
+    },
+    {
+      "id": "s09",
+      "reason": "Ends quiet and forward-looking: the tradition continues through him.",
+      "beat": "The boy and the horse look out over the highlands.",
+      "shot_size": "wide",
+      "duration_s": 9,
+      "narration": {
+        "text": "አንድ ቀን ይህን ጭራ ለልጅህ ትሰጠዋለህ። ታሪካችን በአንተ ይቀጥላል።",
+        "subtitle_en": "One day you will give this chira to your own child. Our story goes on through you."
+      },
+      "keyframe": {
+        "prompt": "the grandson and his horse standing alone at the edge of the celebration field, seen from slightly behind, looking out over wide green highlands in warm late-morning light, holding in his right hand at his side a chira, a traditional Agew fly whisk of long pale cream horse hair bound to a short handle wrapped in dark leather catching the light; the horse is a young chestnut horse with a white blaze, red leather saddle over a woven saddle cloth in red, yellow, green and blue stripes, a beaded breast collar with rows of white shells, long red and yellow wool tassels on the bridle and forehead, small brass bells on the collar, subject centred",
+        "characters": [
+          "grandson"
+        ],
+        "seed": 109
+      },
+      "motion": {
+        "mode": "kenburns",
+        "prompt": "",
+        "seed": 209,
+        "priority": 9,
+        "zoom_from": 1.1,
+        "zoom_to": 1.0,
+        "pan": "none"
+      },
+      "framing": {
+        "focus_x": 0.5,
+        "focus_y": 0.45
+      }
+    }
+  ],
+  "end_card": {
+    "lines": [
+      "In memory of Ato Teshale Belete",
+      "This film was made with AI",
+      "Narration written for this film, in his voice",
+      "Images: FLUX.2 klein · Video: Wan 2.2",
+      "Music: ACE-Step 1.5 · Voice: Gemini TTS"
+    ],
+    "duration_s": 4
+  }
+}
